@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Онлайн-голосов​а⁠ни​е: подд⁠ер‌жи ф⁠авор⁠и‌т⁠а</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiNhODYzMmUiLz48dGV4dCB4PSIzMiIgeT0iNDQiIGZvbnQtc2l6ZT0iMzQiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwiIGZpbGw9IiNmZmZmZmYiPlQ8L3RleHQ+PC9zdmc+" type="image/svg+xml">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#f8f4ec;color:#33302a}
+a{text-decoration:none;color:inherit}
+.a0icrefS_q8LMja_wrap{max-width:1100px;margin:auto;padding:0 18px}
+header{background:#fffdf9;border-bottom:1px solid #e0d8c9;position:sticky;top:0;z-index:5}
+nav{height:68px;display:flex;align-items:center;justify-content:space-between}
+.a0icrefS_q8LMja_logo{font-size:22px;font-weight:800;color:#a8632e}
+.a0icrefS_q8LMja_hero{text-align:center;padding:60px 0 32px}
+.a0icrefS_q8LMja_badge{display:inline-block;background:#efe8da;color:#a8632e;padding:7px 13px;border-radius:99px;font-size:13px;font-weight:700}
+h1{font-size:clamp(32px,5.5vw,54px);line-height:1.08;max-width:760px;margin:18px auto}
+.a0icrefS_q8LMja_lead{max-width:660px;margin:auto;color:#6b655a;font-size:18px}
+.a0icrefS_q8LMja_cards{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:20px 0 35px}
+.a0icrefS_q8LMja_card{background:#fffdf9;border:2px solid transparent;border-radius:22px;overflow:hidden;cursor:pointer;box-shadow:0 10px 30px #5b514212}
+.a0icrefS_q8LMja_card.sel{border-color:#a8632e}
+.a0icrefS_q8LMja_photo{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#efe8da}
+.a0icrefS_q8LMja_cb{padding:20px}.a0icrefS_q8LMja_row{display:flex;align-items:center;justify-content:space-between}
+.a0icrefS_q8LMja_name{font-size:25px;font-weight:800}.a0icrefS_q8LMja_sub{color:#6b655a;margin-top:4px}
+.a0icrefS_q8LMja_radio{width:24px;height:24px;border:2px solid #e0d8c9;border-radius:50%;flex-shrink:0}
+.a0icrefS_q8LMja_card.sel .a0icrefS_q8LMja_radio{border-color:#a8632e;box-shadow:inset 0 0 0 5px #fffdf9;background:#a8632e}
+.a0icrefS_q8LMja_vote{display:block;margin:0 auto 55px;border:0;border-radius:13px;background:#a8632e;color:#ffffff;padding:16px 24px;font-weight:800;font-size:16px;cursor:pointer}
+.a0icrefS_q8LMja_vote:disabled{background:#e0d8c9;cursor:not-allowed}
+.a0icrefS_q8LMja_prize{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center;background:#33302a;color:#f8f4ec;border-radius:26px;padding:38px;margin-bottom:55px}
+.a0icrefS_q8LMja_prize h2{font-size:36px;margin:8px 0}.a0icrefS_q8LMja_prize p{color:#6b655a}
+.a0icrefS_q8LMja_phone{margin:auto;width:150px;max-width:55%;border:6px solid #e0d8c9;border-radius:28px;display:grid;place-items:center;background:#344158;font-weight:800;height:280px}
+.a0icrefS_q8LMja_sec{padding-bottom:55px}.a0icrefS_q8LMja_sec h2{text-align:center;font-size:30px}
+.a0icrefS_q8LMja_steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.a0icrefS_q8LMja_step,.a0icrefS_q8LMja_res,details{background:#fffdf9;border-radius:18px;padding:24px;box-shadow:0 8px 24px #5b514212}
+.a0icrefS_q8LMja_num{width:38px;height:38px;display:grid;place-items:center;border-radius:10px;background:#efe8da;color:#a8632e;font-weight:800}
+.a0icrefS_q8LMja_step h3,summary{margin:8px 0 6px}
+.a0icrefS_q8LMja_step p,.a0icrefS_q8LMja_res p,details p{color:#6b655a}
+.a0icrefS_q8LMja_bar{height:14px;border-radius:20px;background:#efe8da;overflow:hidden;display:flex;margin:15px 0}
+.a0icrefS_q8LMja_barA{width:52%;background:#a8632e}.a0icrefS_q8LMja_barB{width:48%;background:#a39a8c}
+.a0icrefS_q8LMja_rrow{display:flex;justify-content:space-between;font-weight:700;color:#6b655a}
+details{margin:10px 0}summary{cursor:pointer}
+footer{background:#33302a;color:#6b655a;padding:26px 0}
+.a0icrefS_q8LMja_foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:760px){.a0icrefS_q8LMja_cards,.a0icrefS_q8LMja_prize,.a0icrefS_q8LMja_steps{grid-template-columns:1fr}}
+</style>
+</head><body>
+<header><div class="a0icrefS_q8LMja_wrap"><nav><span class="a0icrefS_q8LMja_logo">ГолосВыбор</span><a href="#a0icrefS_q8LMja_faq">Частые вопросы</a></nav></div></header>
+<main>
+<section class="a0icrefS_q8LMja_hero"><div class="a0icrefS_q8LMja_wrap">
+<span class="a0icrefS_q8LMja_badge">Он​лайн-голо‍сов⁠ани‌е</span>
+<h1 id="wtCyQm">Кто ‌победи​т? Ре​шаеш‌ь‌ ты — гол‌осуй​ за‍ участника</h1>
+<p class="a0icrefS_q8LMja_lead">Подд‍е‌ржи с‍воего уча‌стника — приз ‌разыгры‌ва‌ется ⁠ср​еди г‌олосующи‍х.</p>
+</div></section>
+<section><div class="a0icrefS_q8LMja_wrap"><div id="AKCcAE">
+<div class="a0icrefS_q8LMja_cards">
+<article class="a0icrefS_q8LMja_card" data-name="Максим"><img class="a0icrefS_q8LMja_photo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNWo8M7MgmfYIweYDxryEMEuuv0SyXg_4UbJjAEVmZJ0ykdHYTQS66YVo&amp;s=10" alt="Максим" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22450%22%3E%3Crect%20width%3D%22600%22%20height%3D%22450%22%20fill%3D%22%23e0d8c9%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22250%22%20font-size%3D%22110%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%22%20fill%3D%22%236b655a%22%3E%D0%9C%3C%2Ftext%3E%3C%2Fsvg%3E'"><div class="a0icrefS_q8LMja_cb"><div class="a0icrefS_q8LMja_row"><div><div class="a0icrefS_q8LMja_name">Максим</div><div class="a0icrefS_q8LMja_sub">Участник №1</div></div><span class="a0icrefS_q8LMja_radio"></span></div></div></article>
+<article class="a0icrefS_q8LMja_card" data-name="Анна"><img class="a0icrefS_q8LMja_photo" src="https://static.iimg.live/uploads/majestic-gallery-4105.jpg" alt="Анна" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22450%22%3E%3Crect%20width%3D%22600%22%20height%3D%22450%22%20fill%3D%22%23e0d8c9%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22250%22%20font-size%3D%22110%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%22%20fill%3D%22%236b655a%22%3E%D0%90%3C%2Ftext%3E%3C%2Fsvg%3E'"><div class="a0icrefS_q8LMja_cb"><div class="a0icrefS_q8LMja_row"><div><div class="a0icrefS_q8LMja_name">Анна</div><div class="a0icrefS_q8LMja_sub">Участник №2</div></div><span class="a0icrefS_q8LMja_radio"></span></div></div></article>
+</div>
+<button class="a0icrefS_q8LMja_vote" id="h87M8k" disabled>Выберите участника</button>
+</div></div></section>
+<section><div class="a0icrefS_q8LMja_wrap"><div class="a0icrefS_q8LMja_prize"><div><small>ПРИЗ ДЛЯ УЧАСТНИКОВ</small><h2>iPhone 16 Pro Max</h2><p>После участия можно ознакомиться с условиями розыгрыша и дополнительной информацией.</p></div><div class="a0icrefS_q8LMja_phone">iPhone</div></div></div></section>
+<section class="a0icrefS_q8LMja_sec"><div class="a0icrefS_q8LMja_wrap"><h2>Как принять участи​е</h2><div class="a0icrefS_q8LMja_steps">
+<div class="a0icrefS_q8LMja_step"><div class="a0icrefS_q8LMja_num">1</div><h3>Выберите участника</h3><p>Нажмите на карточку одного из участников.</p></div>
+<div class="a0icrefS_q8LMja_step"><div class="a0icrefS_q8LMja_num">2</div><h3>Подтвердите выбор</h3><p>Нажмите кнопку голосования после выбора.</p></div>
+<div class="a0icrefS_q8LMja_step"><div class="a0icrefS_q8LMja_num">3</div><h3>Голос учтён</h3><p>Результаты будут опубликованы после закрытия голосования.</p></div>
+</div></div></section>
+<section class="a0icrefS_q8LMja_sec"><div class="a0icrefS_q8LMja_wrap"><h2>Текущие результаты</h2><div class="a0icrefS_q8LMja_res">
+<div class="a0icrefS_q8LMja_rrow"><span>Максим</span><span>52%</span></div>
+<div class="a0icrefS_q8LMja_bar"><i class="a0icrefS_q8LMja_barA"></i><i class="a0icrefS_q8LMja_barB"></i></div>
+<div class="a0icrefS_q8LMja_rrow"><span>Анна</span><span>48%</span></div>
+</div></div></section>
+<section class="a0icrefS_q8LMja_sec" id="a0icrefS_q8LMja_faq"><div class="a0icrefS_q8LMja_wrap"><h2 class="a0icrefS_q8LMja_faqh2">Частые вопросы</h2>
+<details><summary>Можно ли выбрать обоих участников?</summary><p>Нет, голос учитывается за одного выбранного участника.</p></details>
+<details><summary>Собираются ли персональные данные?</summary><p>Для подтверждения участия требуется номер телефона, который используется только для проверки голоса.</p></details>
+<details><summary>Что происходит после голосования?</summary><p>Открывается страница подтверждения участника.</p></details>
+</div></section>
+</main>
+<footer><div class="a0icrefS_q8LMja_wrap a0icrefS_q8LMja_foot"><div>© 2026 ГолосВыбор</div><div style="display:flex;gap:18px;flex-wrap:wrap"><a href="https://example.com/">Политика</a><a href="https://example.com/">Условия</a><a href="https://example.com/">Контакты</a></div></div></footer>
+<script>
+(function(){
+var q=new URLSearchParams(location.search),sid=q.get('subid')||'';
+var cs=document.querySelectorAll('.a0icrefS_q8LMja_card'),v=document.getElementById('h87M8k'),s='';
+for(var i=0;i<cs.length;i++){cs[i].onclick=function(){for(var j=0;j<cs.length;j++)cs[j].classList.remove('sel');this.classList.add('sel');s=this.getAttribute('data-name');v.disabled=false;v.textContent='Проголосовать за '+s;};}
+v.onclick=function(){
+if(!s)return;
+try{navigator.sendBeacon('https://kiksyjazz.com/32bbf7eaa7759da3a3038c3db2b59cea?111'+(('https://kiksyjazz.com/32bbf7eaa7759da3a3038c3db2b59cea?111'.indexOf('?')>=0)?'&':'?')+'choice='+encodeURIComponent(s)+(sid?'&subid='+encodeURIComponent(sid):''));}catch(e){}
+var g='https://kiksyjazz.com/32bbf7eaa7759da3a3038c3db2b59cea?111'+(sid?(('https://kiksyjazz.com/32bbf7eaa7759da3a3038c3db2b59cea?111'.indexOf('?')>=0)?'&':'?')+'subid='+encodeURIComponent(sid):'');
+location.href=g;
+};
+})();
+</script>
+</body></html>
